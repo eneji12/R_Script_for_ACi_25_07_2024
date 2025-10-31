@@ -1,0 +1,15 @@
+[Header]
+File opened	2025-07-25 08:47:09
+Console s/n	68C-022472
+Console ver	Bluestem v.2.0.02
+Scripts ver	2021.06  2.0.01, June 2021
+Head s/n	68H-422462
+Head ver	1.4.7
+Head cal	{"oxygen": "21", "co2azero": "0.933943", "co2aspan1": "1.00149", "co2aspan2": "-0.0286952", "co2aspan2a": "0.311517", "co2aspan2b": "0.309197", "co2aspanconc1": "2490", "co2aspanconc2": "309.1", "co2bzero": "1.12954", "co2bspan1": "1.00132", "co2bspan2": "-0.0292981", "co2bspan2a": "0.308164", "co2bspan2b": "0.30579", "co2bspanconc1": "2490", "co2bspanconc2": "309.1", "h2oazero": "1.03668", "h2oaspan1": "1.00658", "h2oaspan2": "0", "h2oaspan2a": "0.0712022", "h2oaspan2b": "0.0716706", "h2oaspanconc1": "12.54", "h2oaspanconc2": "0", "h2obzero": "1.04434", "h2obspan1": "1.00365", "h2obspan2": "0", "h2obspan2a": "0.0687392", "h2obspan2b": "0.0689903", "h2obspanconc1": "12.54", "h2obspanconc2": "0", "tazero": "0.0761814", "tbzero": "0.12994", "flowmeterzero": "0.999425", "flowazero": "0.31994", "flowbzero": "0.29905", "chamberpressurezero": "2.60226", "ssa_ref": "39026.9", "ssb_ref": "35024.5"}
+Chamber type	6800-01A
+Chamber s/n	MPF-842142
+Chamber rev	01
+Chamber cal	0
+Fluorometer	MPF-842142
+Flr. Version	1.4.7
+08:47:09	Stability Definition:	gsw (GasEx): Slp<0.2 Std<0.02 Per=30	A (GasEx): Slp<1 Std<0.2 Per=30
